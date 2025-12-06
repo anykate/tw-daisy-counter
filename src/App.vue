@@ -4,7 +4,7 @@ import Heading from "@/components/Heading.vue";
 
 <template>
 	<Heading />
-	<div>Hello World!</div>
+	<div class="bg-amber-100 text-4xl">Hello World!</div>
 </template>
 
 <style>
