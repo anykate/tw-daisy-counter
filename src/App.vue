@@ -5,6 +5,7 @@ import Heading from "@/components/Heading.vue";
 <template>
 	<Heading />
 	<div class="bg-amber-100 text-4xl">Hello World!</div>
+	<button class="btn btn-primary">Primary</button>
 </template>
 
 <style>
